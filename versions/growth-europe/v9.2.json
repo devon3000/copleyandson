@@ -1,0 +1,14 @@
+{
+  "strategy": "Growth Europe",
+  "strategy_slug": "growth-europe",
+  "version": "v9.2",
+  "version_major": 9,
+  "version_minor": 2,
+  "version_patch": 0,
+  "config_sha256": "83f26e20a0358b04f5f4e6718bf1be9d0cb5b2fcfb6cda58ec1259cd06f5b44e",
+  "engine_sha256": "e3ab70a90f977642805231bbfcd879eae18c0292e32484208b3ceff82d7d88ba",
+  "engine_version": "engine-2026.07",
+  "released_at": "2026-11-28T19:52:12.563Z",
+  "released_by": "release:champion",
+  "changelog": "Growth Europe launches: the Monthly Momentum method on UCITS ETFs buyable in both the UK and the EU, benchmarked against MSCI World. Published from Nov 30, 2026; not yet offered.\n\n[acceptance gate skipped: First release of a new model: the acceptance gate would compare Growth Europe with its own staged row. Universe built under constitution §11 (tail screen record rule); stress gate run here against MSCI World.]"
+}
