@@ -251,8 +251,8 @@
     "strategy_slug": "growth-europe",
     "strategy": "Growth Europe",
     "version": "v9.2",
-    "config_sha256": "72f3ac44d3b017ad647d32889f0a64348d33229ee8d17ae79620094687eec0c0",
-    "engine_sha256": "08744c53d898b91d8e17907b3b98898218c8ac3144a2aa5bdb73e447720485f5",
-    "released_at": "2026-11-29T01:45:45.199Z"
+    "config_sha256": "62125de410639ec1150a82b92282f440e9cb8fb50ba0a0334ab0ead227dafb6c",
+    "engine_sha256": "465843ce0bbdca5f87a64ab9cdb7164d665310203a90a92821dcffbc4043265f",
+    "released_at": "2026-11-29T18:35:29.317Z"
   }
 ]
