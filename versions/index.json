@@ -108,8 +108,8 @@
     "strategy": "ETF Growth",
     "version": "v9.2",
     "config_sha256": "6df1c1cf532924bc5f1510b7e06284216a369896d95f46dbbf23438246e36352",
-    "engine_sha256": "17d2147ee2336e6fa416c53deca5ef302c32386d36d3b6a0581b19111a9f0997",
-    "released_at": "2026-11-28T23:42:55.648Z"
+    "engine_sha256": "08744c53d898b91d8e17907b3b98898218c8ac3144a2aa5bdb73e447720485f5",
+    "released_at": "2026-11-29T01:34:37.040Z"
   },
   {
     "strategy_slug": "etf-leveraged-growth",
