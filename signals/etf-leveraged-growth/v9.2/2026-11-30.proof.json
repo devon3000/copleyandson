@@ -1,0 +1,28 @@
+{
+  "stream": "etf-leveraged-growth/v9.2",
+  "date": "2026-11-30",
+  "generated_at_utc": "2026-11-30T22:56:12.556Z",
+  "reveal_date": "2027-02-28",
+  "seq": 1,
+  "prev_root": "0000000000000000000000000000000000000000000000000000000000000000",
+  "root": "8d68d667e4646e79017837e7b3dbe09fa6f2a1793d9f1a98a65794581b9b4dd9",
+  "signature": "nPCfoCcafwT8G02GZ47hTGtqd1OrnKNsQGiDARoEMifpilYuVxVT5+SHaCF4L4Fs4TeOEnLyWMyE3jYhNiULCQ==",
+  "key_id": "a926c6c2a87ea56a",
+  "note": "Ed25519-signed + hash-chained per stream. Verify: pnpm verify:signals. Actual trades revealed on reveal_date as <date>.trades.json; then SHA-256(canonical{date,strategy,target}) === signal_sha256. This proves commitment + ordering publicly; the engine_sha256 is reproducible only by an auditor (private repo) or once the engine is open-sourced.",
+  "strategy": {
+    "strategy": "ETF Leveraged Growth (Champion)",
+    "version": "v9.2",
+    "config_sha256": "80ad973c3ee8245a996ed17eddbdfc21a368ec3aee0aef63d3d7b7f8de9a8c2c",
+    "as_of_date": "2026-11-30",
+    "effective_date": "2026-12-01",
+    "engine_sha256": "7d52f34ba82f25579ba0fff9d70c6bc59973d2b69fa71c35eb8fea62f6f9a701",
+    "engine_sha256_run": "7d52f34ba82f25579ba0fff9d70c6bc59973d2b69fa71c35eb8fea62f6f9a701",
+    "engine_ok": true,
+    "rebalance_triggered": true,
+    "trigger_reason": "scheduled",
+    "gate_active": false,
+    "equity_pct": 80.25,
+    "n_positions": 5,
+    "signal_sha256": "180a2a6ee406e7a454ae1cc367b9466b8d05af62db1d85f81bd209001aa53ce7"
+  }
+}

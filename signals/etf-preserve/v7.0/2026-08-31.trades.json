@@ -1,0 +1,30 @@
+{
+  "stream": "etf-preserve/v7.0",
+  "date": "2026-08-31",
+  "reveal_of": "2026-08-31.proof.json",
+  "strategy": "ETF Preserve (Champion)",
+  "version": "v7.0",
+  "as_of_date": "2026-08-31",
+  "effective_date": "2026-09-01",
+  "config_sha256": "5791a6affb18f8eb0089e3335fcc11fd03fa5613973f555abe27f55f55cf7f66",
+  "engine_sha256": "9caf366c196d480a7bb925a47c92e90474b3e87fd3c21c837101abc3a5daad50",
+  "target": [
+    {
+      "symbol": "SOXX",
+      "weight": 0.22609
+    },
+    {
+      "symbol": "VCSH",
+      "weight": 0.303541
+    },
+    {
+      "symbol": "VLUE",
+      "weight": 0.166828
+    },
+    {
+      "symbol": "VTIP",
+      "weight": 0.303541
+    }
+  ],
+  "signal_sha256": "6dfa7b886f190061626a937a39e19710bd8c6b3d75873033b87e3bd714c89581"
+}

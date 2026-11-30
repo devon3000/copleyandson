@@ -1,0 +1,34 @@
+{
+  "stream": "etf-growth/v7.0",
+  "date": "2026-08-31",
+  "reveal_of": "2026-08-31.proof.json",
+  "strategy": "ETF Growth (Champion)",
+  "version": "v7.0",
+  "as_of_date": "2026-08-31",
+  "effective_date": "2026-09-01",
+  "config_sha256": "a1bb22bf1aedc6d404713d360d6f292dc4afd59ddb993bd22bb692dcc07c4b51",
+  "engine_sha256": "9caf366c196d480a7bb925a47c92e90474b3e87fd3c21c837101abc3a5daad50",
+  "target": [
+    {
+      "symbol": "KRE",
+      "weight": 0.245014
+    },
+    {
+      "symbol": "SOXX",
+      "weight": 0.152826
+    },
+    {
+      "symbol": "VLUE",
+      "weight": 0.231313
+    },
+    {
+      "symbol": "VTV",
+      "weight": 0.250847
+    },
+    {
+      "symbol": "XPH",
+      "weight": 0.12
+    }
+  ],
+  "signal_sha256": "be28d6d6fcb4f70016ae29486c604166d8d82a2ca198b29236a3b705de385600"
+}
