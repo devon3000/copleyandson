@@ -1,7 +1,7 @@
 {
   "stream": "etf-growth/v9.2",
   "date": "2026-11-30",
-  "generated_at_utc": "2026-11-30T22:56:12.556Z",
+  "generated_at_utc": "2026-11-30T22:56:12.834021+00:00",
   "reveal_date": "2027-02-28",
   "seq": 1,
   "prev_root": "0000000000000000000000000000000000000000000000000000000000000000",
@@ -9,24 +9,24 @@
   "signature": "oEnTc4Y4FvtwJ9BHm3sA4hDmdI9iA4VplVy80CdZ8vp64K6+RdsJN9PmdZeHuiTckccZmgIQCntDStAF1ThECg==",
   "key_id": "a926c6c2a87ea56a",
   "succeeds": {
-    "stream": "etf-growth/v9.1",
-    "root": "809b417b3551f8d4584cba91fd3ec26f4a509bb2e6029d4d7df3329eca7f61ef"
+    "root": "809b417b3551f8d4584cba91fd3ec26f4a509bb2e6029d4d7df3329eca7f61ef",
+    "stream": "etf-growth/v9.1"
   },
   "note": "Ed25519-signed + hash-chained per stream. Verify: pnpm verify:signals. Actual trades revealed on reveal_date as <date>.trades.json; then SHA-256(canonical{date,strategy,target}) === signal_sha256. This proves commitment + ordering publicly; the engine_sha256 is reproducible only by an auditor (private repo) or once the engine is open-sourced.",
   "strategy": {
-    "strategy": "ETF Growth (Champion)",
     "version": "v9.2",
-    "config_sha256": "6df1c1cf532924bc5f1510b7e06284216a369896d95f46dbbf23438246e36352",
-    "as_of_date": "2026-11-30",
-    "effective_date": "2026-12-01",
-    "engine_sha256": "7d52f34ba82f25579ba0fff9d70c6bc59973d2b69fa71c35eb8fea62f6f9a701",
-    "engine_sha256_run": "7d52f34ba82f25579ba0fff9d70c6bc59973d2b69fa71c35eb8fea62f6f9a701",
+    "strategy": "ETF Growth (Champion)",
     "engine_ok": true,
-    "rebalance_triggered": true,
-    "trigger_reason": "scheduled",
-    "gate_active": false,
+    "as_of_date": "2026-11-30",
     "equity_pct": 80.25,
+    "gate_active": false,
     "n_positions": 5,
-    "signal_sha256": "5828a8af66077281868adeb1864ffa8ebb86641ca9fede01a67a0b9bd38fded2"
+    "config_sha256": "6df1c1cf532924bc5f1510b7e06284216a369896d95f46dbbf23438246e36352",
+    "engine_sha256": "7d52f34ba82f25579ba0fff9d70c6bc59973d2b69fa71c35eb8fea62f6f9a701",
+    "signal_sha256": "5828a8af66077281868adeb1864ffa8ebb86641ca9fede01a67a0b9bd38fded2",
+    "effective_date": "2026-12-01",
+    "trigger_reason": "scheduled",
+    "engine_sha256_run": "7d52f34ba82f25579ba0fff9d70c6bc59973d2b69fa71c35eb8fea62f6f9a701",
+    "rebalance_triggered": true
   }
 }
