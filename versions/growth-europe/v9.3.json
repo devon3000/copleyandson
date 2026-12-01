@@ -1,0 +1,14 @@
+{
+  "strategy": "Growth Europe",
+  "strategy_slug": "growth-europe",
+  "version": "v9.3",
+  "version_major": 9,
+  "version_minor": 3,
+  "version_patch": 0,
+  "config_sha256": "16f868be1f50c84e350b6d43f26425c78b1e66ac6e941dcd35e9fe4bcc288553",
+  "engine_sha256": "4d302f4b4ab23214b9672d62b5efeafc6e37abccf990481ccf655215465140cf",
+  "engine_version": "engine-2026.07",
+  "released_at": "2026-12-01T06:52:41.117Z",
+  "released_by": "release:champion",
+  "changelog": "The cluster cap binds the solved book: every cluster the cap applies to is a row of the solve, whether or not the pre-solve book was over it (cluster_cap.solve_row). The 2026-11-30 print on v9.2 held US and European energy at 74% of the equity sleeve against the 60% cap; the 2026-11-26 book, which the 3-day blend carried in, was 100% energy because the pair sat 0.7 points under the cap before the solve and so received no row.\n\n[acceptance gate skipped: Devon 2026-12-01, to reprint the 2026-11-30 book before the European session: the offset panel was not run. The N=1 gate was run and every leg it could evaluate passed (CAGR 23.43% → 23.45%, maxDD −17.26% both, worst-12mo −0.44% both, stress gate pass, both halves pass, 7 of 86 books changed); it refused only on 7c, which needs the panel. The panel is owed.]"
+}
