@@ -1,0 +1,28 @@
+{
+  "stream": "growth-europe/v9.2",
+  "date": "2026-11-30",
+  "generated_at_utc": "2026-12-01T01:30:51.944Z",
+  "reveal_date": "2027-02-28",
+  "seq": 1,
+  "prev_root": "0000000000000000000000000000000000000000000000000000000000000000",
+  "root": "45dfc6e4ff435403380cb22c1b3197e10947bad81c7a148edea01d87290ff826",
+  "signature": "2+MYMd5oX6okk7dveEHo/+WgLgRc+dxWOzUSkZ0qdHgDG3u4PwYnCPJN6l/oQqadqjiIl5hCQHhHJDZw3ZvFAA==",
+  "key_id": "a926c6c2a87ea56a",
+  "note": "Ed25519-signed + hash-chained per stream. Verify: pnpm verify:signals. Actual trades revealed on reveal_date as <date>.trades.json; then SHA-256(canonical{date,strategy,target}) === signal_sha256. This proves commitment + ordering publicly; the engine_sha256 is reproducible only by an auditor (private repo) or once the engine is open-sourced.",
+  "strategy": {
+    "strategy": "Growth Europe (Champion)",
+    "version": "v9.2",
+    "config_sha256": "62125de410639ec1150a82b92282f440e9cb8fb50ba0a0334ab0ead227dafb6c",
+    "as_of_date": "2026-11-30",
+    "effective_date": "2026-12-01",
+    "engine_sha256": "7d52f34ba82f25579ba0fff9d70c6bc59973d2b69fa71c35eb8fea62f6f9a701",
+    "engine_sha256_run": "7d52f34ba82f25579ba0fff9d70c6bc59973d2b69fa71c35eb8fea62f6f9a701",
+    "engine_ok": true,
+    "rebalance_triggered": true,
+    "trigger_reason": "scheduled",
+    "gate_active": false,
+    "equity_pct": 80.25,
+    "n_positions": 4,
+    "signal_sha256": "cafca315536a87f14f147d112f7673a83de7b040ac504bdd9aaaa7a5961ace3d"
+  }
+}
