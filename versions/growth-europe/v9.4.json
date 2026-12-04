@@ -1,0 +1,14 @@
+{
+  "strategy": "Growth Europe",
+  "strategy_slug": "growth-europe",
+  "version": "v9.4",
+  "version_major": 9,
+  "version_minor": 4,
+  "version_patch": 0,
+  "config_sha256": "46e17adc8c27718e7fd23b9ebcca2f3298a0abc115ffaaca48306b33a068dbe5",
+  "engine_sha256": "7e9d91650f29a82302980c59c6568e00e6e8c4320c5c2d55f786159d877e55e8",
+  "engine_version": "engine-2026.07",
+  "released_at": "2026-12-04T19:17:57.871Z",
+  "released_by": "release:champion",
+  "changelog": "Blend scale-up made volatility-aware (decision_ensemble.scale_up: volatility_aware, Walk §9.39–§9.39d). When the blended book is scaled back up to the fresh sleeve size it is refitted so it stays inside the volatility and world-mix limits; the engine's own book is refitted too; a window that mixes limit states is left as blended. Over-limit traded books in the record fall from 43–56 to 0–5 per US model and 13–16 to 0 on Growth Europe. D6 regression accepted by Devon 2026-12-04: the changes are de minimis (one cadence phase: a stretch behind the benchmark from 2020-03 closes 2024-10 in place of 2024-01; RDD3y +0.15pp mean).\n\n[hard-gate exception (objective-centre-held) — waived: objective: centre held within noise (ΔCAGR -0.04%, below the 0.30% bar) and no other target improves beyond materiality. Reason: risk control whose benefit (over-limit traded books falling to near zero) is not a gate target; the centre is held within noise. Devon 2026-12-04, Walk §9.42.]\n\n[D6 regression accepted on cadence D6 RDD3y (mean +0.15pp), cadence D6 longest underwater (d) (mean +68d): the changes are de minimis (one cadence phase: a stretch behind the benchmark from 2020-03 closes 2024-10 in place of 2024-01; RDD3y +0.15pp mean).]"
+}
