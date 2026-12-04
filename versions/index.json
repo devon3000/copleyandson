@@ -128,6 +128,14 @@
     "released_at": "2026-11-30T19:46:22.037Z"
   },
   {
+    "strategy_slug": "etf-leveraged-growth",
+    "strategy": "ETF Leveraged Growth",
+    "version": "v9.3",
+    "config_sha256": "3994e37ef773516d363c3c99285a97a6653c059d937d7a8887fe110bf0c9251c",
+    "engine_sha256": "7e9d91650f29a82302980c59c6568e00e6e8c4320c5c2d55f786159d877e55e8",
+    "released_at": "2026-12-04T21:02:17.690Z"
+  },
+  {
     "strategy_slug": "etf-preserve",
     "strategy": "ETF Preserve",
     "version": "v6.0",

@@ -1,0 +1,14 @@
+{
+  "strategy": "ETF Leveraged Growth",
+  "strategy_slug": "etf-leveraged-growth",
+  "version": "v9.3",
+  "version_major": 9,
+  "version_minor": 3,
+  "version_patch": 0,
+  "config_sha256": "3994e37ef773516d363c3c99285a97a6653c059d937d7a8887fe110bf0c9251c",
+  "engine_sha256": "7e9d91650f29a82302980c59c6568e00e6e8c4320c5c2d55f786159d877e55e8",
+  "engine_version": "engine-2026.07",
+  "released_at": "2026-12-04T21:02:17.690Z",
+  "released_by": "release:champion",
+  "changelog": "Blend scale-up made volatility-aware (decision_ensemble.scale_up: volatility_aware, Walk §9.39–§9.39d). When the blended book is scaled back up to the fresh sleeve size it is refitted so it stays inside the volatility and world-mix limits; the engine's own book is refitted too; a window that mixes limit states is left as blended. Over-limit traded books in the record fall from 43–56 to 0–5 per US model and 13–16 to 0 on Growth Europe. D6 regression accepted by Devon 2026-12-04: risk control at minimal cost, a good trade (1y windows trailing +0.74pp off-path median from mid-2024 at day 11 and late 2017 at day 6; cadence underwater +5d mean; panel centre CAGR +0.49pp).\n\n[D6 regression accepted on long bull (1y windows trailing), cadence D6 longest underwater (d) (mean +5d): risk control at minimal cost, a good trade (1y windows trailing +0.74pp off-path median from mid-2024 at day 11 and late 2017 at day 6; cadence underwater +5d mean; panel centre CAGR +0.49pp).]"
+}
