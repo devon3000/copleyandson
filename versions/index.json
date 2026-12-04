@@ -256,6 +256,14 @@
     "released_at": "2026-11-30T19:36:58.630Z"
   },
   {
+    "strategy_slug": "etf-preserve",
+    "strategy": "ETF Preserve",
+    "version": "v9.3",
+    "config_sha256": "ec7adfc13858eebe0a2e8c84ffbe19b66680867daf34ff147efe3c2f4d42051c",
+    "engine_sha256": "7e9d91650f29a82302980c59c6568e00e6e8c4320c5c2d55f786159d877e55e8",
+    "released_at": "2026-12-04T20:24:53.593Z"
+  },
+  {
     "strategy_slug": "growth-europe",
     "strategy": "Growth Europe",
     "version": "v9.2",
